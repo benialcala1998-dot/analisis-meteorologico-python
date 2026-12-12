@@ -1,0 +1,14 @@
+.venv/
+.env
+.env.*
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+*.pyc
+*.db
+*.sqlite*
+*.pem
+*.p12
+Thumbs.db
+.DS_Store
+*.csv
